@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Differential Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Differential Calculator</h1>
+    </header>
+
+    <div id="layout">
+        <div id="left">
+            <main id="notebook">
+                <!-- Cells injected here by main.js -->
+            </main>
+
+            <div id="toolbar">
+                <button id="add-cell-btn" title="Add new cell (Shift+Enter runs current)">+ Add Cell</button>
+            </div>
+        </div>
+
+        <aside id="sidebar">
+            Example Usage <br>
+            function f(x) = 3x + 2 <br>
+            print f <br>
+            derive f <br>
+            print derive f <br>
+            eval f at 3 <br>
+            eval derive f at 3 <br>
+            tangent f at 3
+        </aside>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+
+</html>
